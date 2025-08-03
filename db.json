@@ -1,1 +1,91 @@
-{}
+{
+  "quotes": [
+    {
+      "id": 1,
+      "text": "В квантовом мире все состояния существуют одновременно, пока не произведено наблюдение.",
+      "author": "Кибер-Оракул",
+      "category": "quantum",
+      "tags": ["философия", "квантовая физика", "сознание"],
+      "likes": 0,
+      "isApproved": true,
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "text": "Информация течет по нейронным путям как электрические импульсы по проводам.",
+      "author": "Кибер-Оракул",
+      "category": "network",
+      "tags": ["нейронные сети", "информация", "технологии"],
+      "likes": 0,
+      "isApproved": true,
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@darlingx.com",
+      "password": "$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewdBPj4J/8KqKqKq",
+      "role": "admin",
+      "isActive": true,
+      "lastLoginAt": "2024-01-01T00:00:00.000Z",
+      "lastLoginIp": "127.0.0.1",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "oracle_responses": [
+    {
+      "id": 1,
+      "question": "Что такое реальность?",
+      "answer": "Реальность — всего лишь согласованная иллюзия, симуляция, основанная на ограниченном восприятии сенсорных данных.",
+      "category": "metaphysical",
+      "animation": {
+        "speed": 35,
+        "style": "metaphysical",
+        "glowColor": "147, 112, 219"
+      },
+      "sound": "ethereal",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "analytics": {
+    "total_quotes": 2,
+    "total_users": 1,
+    "total_oracle_requests": 1,
+    "popular_categories": {
+      "quantum": 1,
+      "network": 1,
+      "metaphysical": 1,
+      "systems": 0
+    },
+    "last_updated": "2024-01-01T00:00:00.000Z"
+  },
+  "settings": {
+    "site_name": "DarlingX",
+    "site_description": "Твой любимый",
+    "maintenance_mode": false,
+    "allow_registration": true,
+    "require_approval": false,
+    "max_quotes_per_user": 10,
+    "rate_limit": {
+      "quotes_per_hour": 5,
+      "oracle_requests_per_hour": 10
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "last_backup": "2024-01-01T00:00:00.000Z",
+    "created_at": "2024-01-01T00:00:00.000Z",
+    "updated_at": "2024-01-01T00:00:00.000Z"
+  }
+}
